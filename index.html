@@ -1302,122 +1302,6 @@
                 >
               </div>
             </div>
-            <!-- [2] RFMT -->
-            <div class="pub-item" id="pub-2-rfmt">
-              <div class="pub-top">
-                <div class="pub-thumb-wrap">
-                  <img
-                    class="pub-thumb"
-                    src="material/images/RFMT_logo.png"
-                    alt="RFMT logo"
-                  />
-                </div>
-                <div class="pub-body">
-                  <div class="pub-num-title">
-                    <span class="pub-num">[2]</span>
-                    <span class="pub-title"
-                      >RFMT at WMT 2026 General Translation Task</span
-                    >
-                  </div>
-                  <div class="pub-authors">
-                    <span class="en-only">
-                      <strong>Ryosuke Matsuda</strong>, Keito Kudo, Ryo Fujii,
-                      Takumi Ito, Makoto Morishita, Jun Suzuki
-                    </span>
-                    <span class="ja-only">
-                      <strong>松田 陵佑</strong>, 工藤 慧音, 藤井 諒, 伊藤 匠,
-                      森下 真, 鈴木 潤
-                    </span>
-                  </div>
-                  <div class="pub-venue">
-                    <span class="en-only">
-                      <em
-                        >Proceedings of the Eleventh Conference on Machine
-                        Translation (WMT 2026)</em
-                      >, 2026.
-                    </span>
-                    <span class="ja-only">
-                      <em
-                        >Proceedings of the Eleventh Conference on Machine
-                        Translation（WMT 2026）</em
-                      >, 2026年.
-                    </span>
-                  </div>
-                  <div class="pub-actions">
-                    <div class="pub-links">
-                      <a
-                        class="pub-link"
-                        href="https://rfmt-wmt2026.github.io/"
-                        target="_blank"
-                        rel="noopener"
-                      >
-                        <span class="en-only">Website</span>
-                        <span class="ja-only">ウェブサイト</span>
-                      </a>
-                    </div>
-                    <button
-                      class="pub-abstract-btn"
-                      aria-expanded="false"
-                      aria-controls="abstract-2-rfmt"
-                    >
-                      <span class="en-only">Abstract</span>
-                      <span class="ja-only">概要</span>
-                      <svg
-                        class="chevron"
-                        width="13"
-                        height="13"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <path d="m6 9 6 6 6-6" />
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-              </div>
-              <div class="pub-abstract-wrap">
-                <div class="pub-abstract-inner">
-                  <div class="pub-abstract" id="abstract-2-rfmt">
-                    <div class="pub-abstract-label">
-                      <span class="en-only">Abstract</span>
-                      <span class="ja-only">概要</span>
-                    </div>
-                    <span class="en-only">
-                      We participated in the constrained (open-weight) track of
-                      the WMT 2026 General Machine Translation Task for the
-                      English-to-Japanese and Simplified Chinese-to-Japanese
-                      directions. Our system builds on Marco-MT-Algharb, a
-                      strong open-weight translation model from the previous
-                      WMT General MT task. We further fine-tuned this model to
-                      generate more natural Japanese translations. To this end,
-                      we constructed a <b>C</b>ontext-<b>A</b>ware
-                      <b>JA</b>panese <b>L</b>inguistic <b>A</b>cceptability
-                      dataset (CAJALA). During annotation, human annotators
-                      were shown multiple paraphrased variants of a segment
-                      within its document-level context and asked to select
-                      the most natural one. We then back-translated the CAJALA
-                      dataset to create parallel data for Direct Preference
-                      Optimization (DPO). We also trained the model to perform
-                      fill-in-the-middle (FIM) translation, in which the model
-                      reconstructs target-side segments from their surrounding
-                      document. At inference, we use Minimum Bayes Risk (MBR)
-                      decoding, followed by selective FIM post-editing of
-                      low-quality segments.
-                    </span>
-                    <span class="ja-only">
-                      本研究では，WMT 2026 General Machine Translation Task
-                      の英語から日本語および簡体字中国語から日本語の方向における，制約付き（オープンウェイト）トラックに参加した．我々のシステムは，前回のWMT General MT
-                      taskで開発された高性能なオープンウェイト翻訳モデルMarco-MT-Algharbを基盤としている．より自然な日本語訳を生成するため，このモデルを追加学習した．そのために，文脈を考慮した日本語言語表現の受容性データセット（CAJALA）を構築した．アノテーションでは，文書レベルの文脈中にあるセグメントについて，複数の言い換え候補をアノテータに提示し，最も自然なものを選択してもらった．続いて，CAJALAデータセットを逆翻訳し，直接選好最適化（DPO）のための対訳データを作成した．また，モデルにフィルイン・ザ・ミドル（FIM）翻訳を学習させ，周囲の文書文脈からターゲット側のセグメントを再構成できるようにした．推論時には最小ベイズリスク（MBR）デコーディングを用い，その後，低品質なセグメントに対して選択的にFIM後編集を行う．
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -1563,7 +1447,122 @@
                       vs. 低品質」のペアを作成する．さらにクラウドソーシングにより，劣化が明確に知覚できるペアのみを残すようフィルタリングし，最終的なテストベッドを構築した．このテストベッドを用いて，既存の評価システムがこれらのペアを正しく順位づけできるかという信頼性を検証する．実験の結果，人間の評価者は
                       84.7%〜96.8%
                       の正解率でより良い長尺動画を判別できる一方，10 観点中 9
-                      観点で既存システムの正解率は人間の判断に及ばず，長尺動画生成の評価における弱点が明らかになった．
+                     観点で既存システムの正解率は人間の判断に及ばず，長尺動画生成の評価における弱点が明らかになった．
+                   </span>
+                 </div>
+               </div>
+             </div>
+            <!-- [2] RFMT -->
+            <div class="pub-item" id="pub-2-rfmt">
+              <div class="pub-top">
+                <div class="pub-thumb-wrap">
+                  <img
+                    class="pub-thumb"
+                    src="material/images/RFMT_logo.png"
+                    alt="RFMT logo"
+                  />
+                </div>
+                <div class="pub-body">
+                  <div class="pub-num-title">
+                    <span class="pub-num">[2]</span>
+                    <span class="pub-title"
+                      >RFMT at WMT 2026 General Translation Task</span
+                    >
+                  </div>
+                  <div class="pub-authors">
+                    <span class="en-only">
+                      <strong>Ryosuke Matsuda</strong>, Keito Kudo, Ryo Fujii,
+                      Takumi Ito, Makoto Morishita, Jun Suzuki
+                    </span>
+                    <span class="ja-only">
+                      <strong>松田 陵佑</strong>, 工藤 慧音, 藤井 諒, 伊藤 匠,
+                      森下 真, 鈴木 潤
+                    </span>
+                  </div>
+                  <div class="pub-venue">
+                    <span class="en-only">
+                      <em
+                        >Proceedings of the Eleventh Conference on Machine
+                        Translation (WMT 2026)</em
+                      >, 2026.
+                    </span>
+                    <span class="ja-only">
+                      <em
+                        >Proceedings of the Eleventh Conference on Machine
+                        Translation（WMT 2026）</em
+                      >, 2026年.
+                    </span>
+                  </div>
+                  <div class="pub-actions">
+                    <div class="pub-links">
+                      <a
+                        class="pub-link"
+                        href="https://rfmt-wmt2026.github.io/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <span class="en-only">Website</span>
+                        <span class="ja-only">ウェブサイト</span>
+                      </a>
+                    </div>
+                    <button
+                      class="pub-abstract-btn"
+                      aria-expanded="false"
+                      aria-controls="abstract-2-rfmt"
+                    >
+                      <span class="en-only">Abstract</span>
+                      <span class="ja-only">概要</span>
+                      <svg
+                        class="chevron"
+                        width="13"
+                        height="13"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="m6 9 6 6 6-6" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="pub-abstract-wrap">
+                <div class="pub-abstract-inner">
+                  <div class="pub-abstract" id="abstract-2-rfmt">
+                    <div class="pub-abstract-label">
+                      <span class="en-only">Abstract</span>
+                      <span class="ja-only">概要</span>
+                    </div>
+                    <span class="en-only">
+                      We participated in the constrained (open-weight) track of
+                      the WMT 2026 General Machine Translation Task for the
+                      English-to-Japanese and Simplified Chinese-to-Japanese
+                      directions. Our system builds on Marco-MT-Algharb, a
+                      strong open-weight translation model from the previous
+                      WMT General MT task. We further fine-tuned this model to
+                      generate more natural Japanese translations. To this end,
+                      we constructed a <b>C</b>ontext-<b>A</b>ware
+                      <b>JA</b>panese <b>L</b>inguistic <b>A</b>cceptability
+                      dataset (CAJALA). During annotation, human annotators
+                      were shown multiple paraphrased variants of a segment
+                      within its document-level context and asked to select
+                      the most natural one. We then back-translated the CAJALA
+                      dataset to create parallel data for Direct Preference
+                      Optimization (DPO). We also trained the model to perform
+                      fill-in-the-middle (FIM) translation, in which the model
+                      reconstructs target-side segments from their surrounding
+                      document. At inference, we use Minimum Bayes Risk (MBR)
+                      decoding, followed by selective FIM post-editing of
+                      low-quality segments.
+                    </span>
+                    <span class="ja-only">
+                      本研究では，WMT 2026 General Machine Translation Task
+                      の英語から日本語および簡体字中国語から日本語の方向における，制約付き（オープンウェイト）トラックに参加した．我々のシステムは，前回のWMT General MT
+                      taskで開発された高性能なオープンウェイト翻訳モデルMarco-MT-Algharbを基盤としている．より自然な日本語訳を生成するため，このモデルを追加学習した．そのために，文脈を考慮した日本語言語表現の受容性データセット（CAJALA）を構築した．アノテーションでは，文書レベルの文脈中にあるセグメントについて，複数の言い換え候補をアノテータに提示し，最も自然なものを選択してもらった．続いて，CAJALAデータセットを逆翻訳し，直接選好最適化（DPO）のための対訳データを作成した．また，モデルにフィルイン・ザ・ミドル（FIM）翻訳を学習させ，周囲の文書文脈からターゲット側のセグメントを再構成できるようにした．推論時には最小ベイズリスク（MBR）デコーディングを用い，その後，低品質なセグメントに対して選択的にFIM後編集を行う．
                     </span>
                   </div>
                 </div>
@@ -1573,7 +1572,9 @@
         </div>
       </section>
 
+
       <!-- ── arXiv ── -->
+
       <section>
         <div class="section-title">
           <span class="en-only">arXiv</span>
