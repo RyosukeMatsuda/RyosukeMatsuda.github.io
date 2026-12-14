@@ -17,20 +17,22 @@
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \fancyfoot[L]{\small\color{muted}Ryosuke Matsuda}
-\fancyfoot[R]{\small\color{muted}December 2026 \quad|\quad \thepage}
+\fancyfoot[R]{\small\color{muted}\thepage}
 \titleformat{\section}{\rmfamily\Large\color{navy}}{}{0pt}{}[\color{rulegray}\titlerule]
-\titlespacing*{\section}{0pt}{13pt}{5pt}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
 \newcommand{\entry}[2]{\par\addvspace{5pt}\textbf{#1}\hfill{\small\color{muted}#2}\par}
 \newcounter{publication}
 \newlength{\publicationindent}
 \setlength{\publicationindent}{1.8em}
-% URL, title, venue label, authors, bibliographic details
-\newcommand{\paper}[5]{\par\addvspace{6pt}\stepcounter{publication}%
+% Title, venue label, authors, bibliographic details
+\newcommand{\paper}[4]{\par\addvspace{6pt}\stepcounter{publication}%
   \begin{tabularx}{\linewidth}{@{}p{\publicationindent}@{}>{\raggedright\arraybackslash}X r@{}}
-    [\thepublication] & \textbf{\href{#1}{#2}} & \textbf{\small\color{navy}#3}
-  \end{tabularx}\par
-  {\leftskip=\publicationindent #4\par{\small\color{muted}#5\par}}}
-\newcommand{\paperdescription}[1]{{\leftskip=\publicationindent #1\par}}
+    [\thepublication] & \textbf{#1} & \textbf{\small\color{navy}#2}
+  \end{tabularx}\par\vspace{1pt}
+  {\leftskip=\publicationindent #3\par\vspace{1pt}%
+   {\small\color{muted}#4\par}}}
+\newcommand{\paperlinks}[1]{{\leftskip=\publicationindent\small #1\par}}
+\newcommand{\paperdescription}[1]{\vspace{1pt}{\leftskip=\publicationindent\small #1\par}\vspace{1pt}}
 \newcommand{\me}{\textbf{Ryosuke Matsuda}}
 
 \begin{document}
@@ -49,7 +51,7 @@
 
 \section*{Summary}
 I train machine translation models and design evaluation benchmarks. My first-author paper on
-long-video evaluation was accepted at \textbf{CVPR 2026}. I completed my bachelor's degree in 3 years
+long-video evaluation was accepted at \textbf{CVPR 2026}. I completed my bachelor's degree in \textbf{3~years}
 and was selected for Japan's competitive \textbf{JSPS DC1} doctoral fellowship.
 
 \section*{Education}
@@ -61,7 +63,7 @@ Tohoku University, Graduate School of Information Sciences. Advisor: Jun Suzuki
 
 \entry{Bachelor of Engineering}{Apr 2022 -- Mar 2025}
 Tohoku University, Department of Electrical, Information and Physics Engineering\\
-Completed the 4-year degree in 3 years, one of 5 early graduates in a cohort of 2,402 (0.21\%).
+Graduated one year early (4-year degree in 3 years), one of 5 early graduates out of 2,402 (\textbf{0.21\%}).
 
 \section*{Fellowships and Research Programs}
 \entry{\href{https://www.jsps.go.jp/j-pd/}{JSPS Research Fellowship for Young Scientists (DC1)}}{Apr 2027 -- Mar 2030}
@@ -72,78 +74,70 @@ for \href{https://www.jsps.go.jp/file/storage/j-pd/data/recruiting/2_setsumei_ga
 \entry{\href{https://gp-ds.tohoku.ac.jp/en/overview/illustration.html}{Graduate Program in Data Science}}{Apr 2026 -- present}
 Tohoku University. Estimated admission rate of 20\%.
 
-\section*{Research Experience}
+\section*{Experience}
 \entry{Research Assistant, LINE Yahoo Corporation}{Mar 2025 -- present}
 Conduct part-time research on video generation and evaluation.
 
 \section*{Publications}
-\paper{https://aclanthology.org/2026.wmt-main.73/}
-  {RFMT at WMT 2026 General Translation Task}
+\paper{RFMT at WMT 2026 General Translation Task}
   {WMT 2026}
   {\me, Keito Kudo, Ryo Fujii, Takumi Ito, Makoto Morishita, Jun Suzuki}
-  {Conference on Machine Translation, Budapest, pp.~1344--1371. \quad\href{https://rfmt-wmt2026.github.io/}{Project page}}
+  {Conference on Machine Translation, Budapest, pp.~1344--1371.}
 \paperdescription{We trained RFMT for English and Simplified Chinese to Japanese translation using SFT
 and 2 stages of DPO. We built CAJALA, a dataset of 7,345 human-annotated examples, for the second stage.}
+\paperlinks{\href{https://aclanthology.org/2026.wmt-main.73/}{Paper}\quad
+  \href{https://rfmt-wmt2026.github.io/}{Project}\quad
+  \href{https://huggingface.co/datasets/tohoku-nlp/CAJALA}{Dataset}\quad
+  \href{https://huggingface.co/tohoku-nlp/RFMT}{Model}\quad
+  \href{https://ryosukematsuda.github.io/material/pdf/WMT2026_RFMT_Poster.pdf}{Poster}}
 
-\paper{https://arxiv.org/abs/2603.29186}
-  {SLVMEval: Synthetic Meta Evaluation Benchmark for Text-to-Long Video Generation}
+\paper{SLVMEval: Synthetic Meta Evaluation Benchmark for Text-to-Long Video Generation}
   {CVPR 2026}
   {\me, Keito Kudo, Haruto Yoshida, Nobuyuki Shimizu, Jun Suzuki}
-  {IEEE/CVF Conference on Computer Vision and Pattern Recognition, Denver.
-   \quad\href{https://slvmeval.github.io/}{Project page}}
+  {IEEE/CVF Conference on Computer Vision and Pattern Recognition, Denver.}
 \paperdescription{Our benchmark tests video evaluators on footage nearly 3 hours long. Human judges
 identified the better video more accurately than automated evaluators on 9 of 10 quality dimensions.}
+\paperlinks{\href{https://openaccess.thecvf.com/content/CVPR2026/html/Matsuda_SLVMEval_Synthetic_Meta_Evaluation_Benchmark_for_Text-to-Long_Video_Generation_CVPR_2026_paper.html}{Paper}\quad
+  \href{https://arxiv.org/abs/2603.29186}{arXiv}\quad
+  \href{https://slvmeval.github.io/}{Project}\quad
+  \href{https://huggingface.co/datasets/tohoku-nlp/SLVMEval}{Dataset}\quad
+  \href{https://github.com/tohoku-nlp/SLVMEval}{Code}\quad
+  \href{https://ryosukematsuda.github.io/material/pdf/CVPR2026_SLVMEval_Poster.pdf}{Poster}}
 
-\paper{https://arxiv.org/abs/2606.19005}
-  {Sumi: Open Uniform Diffusion Language Model from Scratch}
+\paper{Sumi: Open Uniform Diffusion Language Model from Scratch}
   {arXiv 2026}
   {Mengyu Ye, Keito Kudo, Wataru Ikeda, \me, Keisuke Sakaguchi, Jun Suzuki}
-  {arXiv:2606.19005, June 2026. \quad\href{https://www.nlp.ecei.tohoku.ac.jp/projects/sumi/}{Project page}}
+  {arXiv:2606.19005, June 2026.}
 \paperdescription{Sumi is an open 7B-parameter diffusion language model pretrained from scratch on 1.5T tokens.}
+\paperlinks{\href{https://arxiv.org/abs/2606.19005}{arXiv}\quad
+  \href{https://www.nlp.ecei.tohoku.ac.jp/projects/sumi/}{Project}\quad
+  \href{https://huggingface.co/tohoku-nlp/sumi-7b}{Model}\quad
+  \href{https://github.com/tohoku-nlp/sumi}{Code}}
 
 \newpage
-\section*{Domestic Publications and Presentations}
-\paper{https://ryosukematsuda.github.io/material/pdf/YANS2026_RyosukeMatsuda.pdf}
-  {Constructing a Japanese Document-Level Acceptability Judgment Dataset and a
+\section*{Selected Publications and Presentations in Japan}
+\paper{Constructing a Japanese Document-Level Acceptability Judgment Dataset and a
    Fill-in-the-Middle Model for Machine Translation}
   {YANS 2026}
   {\me, Keito Kudo, Ryo Fujii, Makoto Morishita, Takumi Ito, Jun Suzuki}
   {Poster, Sendai, August 2026.}
+\paperlinks{\href{https://ryosukematsuda.github.io/material/pdf/YANS2026_RyosukeMatsuda.pdf}{Poster}}
 
-\paper{https://ryosukematsuda.github.io/material/pdf/YANS2026_ShotaMatsuda.pdf}
-  {Comparative Analysis of Likert-Scale and Ranking-Based Evaluation in LLM-as-a-Judge}
-  {YANS 2026}
-  {Shota Matsuda, Keigo Shibata, Sumika Tsuda, Toya Arikawa, Yong Sing Kwek, Wataru Ikeda,
-   Yuka Saito, Akito Taneguchi, \me, Reina Akama, Jun Suzuki}
-  {Poster, Sendai, August 2026. \href{https://yans.anlp.jp/entry/yans2026report}{Encouragement Award to Shota Matsuda (22 of 231 eligible presentations).}}
-
-\paper{https://ryosukematsuda.github.io/material/pdf/YANS2026_Kwekyongsing.pdf}
-  {Statistical Analysis of the Impact of Chat Template Differences on the Performance Evaluation of LLMs}
-  {YANS 2026}
-  {Yong Sing Kwek, Akito Taneguchi, \me, Wataru Ikeda, Keigo Shibata, Sumika Tsuda,
-   Yuka Saito, Shota Matsuda, Toya Arikawa, Reina Akama, Jun Suzuki}
-  {Poster, Sendai, August 2026.}
-
-\paper{https://ryosukematsuda.github.io/material/pdf/YANS2026_Arikawa.pdf}
-  {Power Analysis of Performance Differences among Large Language Models on Evaluation Data from Different Eras}
-  {YANS 2026}
-  {Toya Arikawa, Wataru Ikeda, Yuka Saito, Shota Matsuda, Yong Sing Kwek, Keigo Shibata,
-   Akito Taneguchi, Sumika Tsuda, \me, Reina Akama, Jun Suzuki}
-  {Poster, Sendai, August 2026.}
-
-\paper{https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/C2-1.pdf}
-  {A Meta-Evaluation Benchmark for Long Video Generation Tasks}
+\paper{A Meta-Evaluation Benchmark for Long Video Generation Tasks}
   {NLP 2026}
   {\me, Keito Kudo, Haruto Yoshida, Nobuyuki Shimizu, Jun Suzuki}
   {32nd Annual Meeting of the Association for Natural Language Processing, Utsunomiya,
    pp.~596--601, March 2026.}
+\paperlinks{\href{https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/C2-1.pdf}{Paper}\quad
+  \href{https://ryosukematsuda.github.io/material/pdf/NLP2026_video_Poster.pdf}{Poster}}
 
-\paper{https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q6-14.pdf}
-  {Analysis of Material Perception Capabilities in Large-Scale Visual Language Models}
+\paper{Analysis of Material Perception Capabilities in LVLM}
   {NLP 2025}
   {\me, Daiki Shiono, Ana Brassard, Jun Suzuki}
   {31st Annual Meeting of the Association for Natural Language Processing, Nagasaki,
    pp.~2550--2555, March 2025.}
+\paperlinks{\href{https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q6-14.pdf}{Paper}\quad
+  \href{https://ryosukematsuda.github.io/material/pdf/NLP2025_shitsukan_Poster.pdf}{Poster}}
 
 \section*{Awards}
 \entry{\href{https://jphacks.com/2024/result/}{JPHACKS Innovator Certification and UL Systems Sponsor Award}}{2024}
@@ -162,6 +156,6 @@ Supported students developing applications with generative AI.
 \section*{Skills and Languages}
 \textbf{ML methods}\quad SFT, DPO, synthetic data generation, benchmark design and evaluation\\
 \textbf{Programming and frameworks}\quad Python, C++, Swift / SwiftUI, PyTorch, vLLM, Megatron Bridge\\
-\textbf{Infrastructure and tools}\quad AWS, Docker, Singularity, Git, GitHub, Hugging Face Hub, Codex\\
+\textbf{Infrastructure and tools}\quad AWS, Docker, Singularity, Git, GitHub, Hugging Face Hub, Codex, Orca\\
 \textbf{Languages}\quad Japanese (native), English (fluent)
 \end{document}
